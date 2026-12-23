@@ -7,3 +7,6 @@ build
 npm-debug.log*
 
 tsconfig.tsbuildinfo
+
+# WhatsApp/Supabase secrets for the PHP endpoints (lives outside public_html on the server)
+whatsapp-config.php

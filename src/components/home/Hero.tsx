@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
-import Link from "next/link";
 import { GraduationCap, ArrowRight } from "lucide-react";
 
 interface HeroProps {
@@ -36,10 +35,17 @@ const announcements: Announcement[] = [
     content: (
       <>
         <a
-          href="tel:+914162224144"
+          href="tel:+919486274144"
           className="hover:text-[#FFC83D] underline decoration-white/40 underline-offset-2 hover:decoration-[#FFC83D] transition-colors focus:outline-none focus:ring-1 focus:ring-[#FFC83D] rounded-xs"
         >
-          +91 416 222 41 44
+          94862 74144
+        </a>
+        ,{" "}
+        <a
+          href="tel:+919487021111"
+          className="hover:text-[#FFC83D] underline decoration-white/40 underline-offset-2 hover:decoration-[#FFC83D] transition-colors focus:outline-none focus:ring-1 focus:ring-[#FFC83D] rounded-xs"
+        >
+          94870 21111
         </a>{" "}
         or email us at{" "}
         <a
@@ -198,12 +204,14 @@ export default function Hero({}: HeroProps) {
         </div>
         */}
 
-        {/* Scholarship Exam 2027 - 2028 Button (Moved under hero heading) */}
+        {/* Admissions Open 2027-2028 Button */}
         <div className="mt-4 sm:mt-6 md:mt-7 inline-flex items-center justify-center pointer-events-auto">
-          <Link
-            href="/scholarship-registration"
+          <a
+            href="https://admission.sreejayamschool.edu.in/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group inline-flex items-center gap-2.5 sm:gap-3 px-5 sm:px-7 md:px-8 py-2.5 sm:py-3 rounded-full bg-[#102D46]/95 hover:bg-[#102D46] active:bg-[#0A1E30] backdrop-blur-md border border-[#FFC83D]/90 hover:border-[#FFC83D] text-white shadow-[0_4px_25px_rgba(16,45,70,0.6),0_0_20px_rgba(255,200,61,0.3)] hover:shadow-[0_6px_30px_rgba(16,45,70,0.8),0_0_28px_rgba(255,200,61,0.55)] transition-all duration-300 hover:scale-105 active:scale-95 cursor-pointer select-none"
-            aria-label="Register for Scholarship Exam 2027-2028"
+            aria-label="Apply for Admissions Open 2027-2028"
           >
             {/* Accent Yellow Icon Circle with Navy Graduation Cap */}
             <span className="flex items-center justify-center w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#FFC83D] text-[#102D46] shadow-xs shrink-0 group-hover:scale-110 transition-transform duration-200">
@@ -212,12 +220,12 @@ export default function Hero({}: HeroProps) {
 
             {/* Single-line Button Label */}
             <span className="font-bold text-xs sm:text-[13.5px] md:text-[14px] uppercase tracking-[0.18em] sm:tracking-[0.24em] text-white whitespace-nowrap">
-              SCHOLARSHIP EXAM  2027 - 2028
+              ADMISSIONS OPEN 2027-2028
             </span>
 
             {/* Subtle Right Arrow */}
             <ArrowRight className="w-4 h-4 text-[#FFC83D] shrink-0 transition-transform duration-200 group-hover:translate-x-1" />
-          </Link>
+          </a>
         </div>
       </div>
 
