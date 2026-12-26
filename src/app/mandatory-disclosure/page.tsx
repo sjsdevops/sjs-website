@@ -232,11 +232,11 @@ export default function MandatoryDisclosurePage() {
                           <td className="py-4 px-4 sm:px-6 text-[#102D46]">
                             <div className="flex flex-wrap items-center gap-2">
                               <a
-                                href="tel:948627414"
+                                href="tel:9486274144"
                                 className="inline-flex items-center gap-1.5 text-[#075A9C] hover:text-[#102D46] hover:underline font-medium"
                               >
                                 <Phone className="w-3.5 h-3.5 text-[#075A9C]" />
-                                948627414
+                                9486274144
                               </a>
                               <span className="text-[#94A3B8]">/</span>
                               <a
@@ -311,13 +311,13 @@ export default function MandatoryDisclosurePage() {
                           </td>
                           <td className="py-4 px-4 sm:px-6">
                             <a
-                              href="https://www.sreejayamschool.edu.in"
+                              href="https://sreejayamschool.edu.in"
                               target="_blank"
                               rel="noopener noreferrer"
                               className="inline-flex items-center gap-1.5 font-medium text-[#075A9C] hover:text-[#102D46] hover:underline"
                             >
                               <Globe className="w-4 h-4 text-[#075A9C]" />
-                              www.sreejayamschool.edu.in
+                              sreejayamschool.edu.in
                               <ExternalLink className="w-3.5 h-3.5 opacity-70" />
                             </a>
                           </td>
